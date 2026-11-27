@@ -5,7 +5,7 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative flex min-h-[440px] items-center justify-center overflow-hidden border-b border-white/10 bg-[#0d0b10] py-20 sm:min-h-[540px] sm:py-28 lg:min-h-[620px] lg:py-36"
+      className="relative flex min-h-[calc(100svh-4rem)] w-full items-center justify-center overflow-hidden border-b border-white/10 bg-[#0d0b10] py-16 sm:py-24 lg:py-28"
     >
       <img
         src="/images/heroimage.jpeg"
@@ -15,20 +15,20 @@ export function Hero() {
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-[#0d0b10]/65 via-[#0d0b10]/55 to-[#0d0b10]/85"
+        className="absolute inset-0 bg-gradient-to-b from-[#0d0b10]/70 via-[#0d0b10]/55 to-[#0d0b10]/85"
       />
 
-      <div className="relative z-10 mx-auto w-full max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-        <div className="animate-fade-up">
-          <h1 className="font-display text-[48px] font-extrabold leading-[1.02] tracking-[-0.03em] text-[#ffffff] sm:text-[68px] lg:text-[84px]">
-            Belle Vie
-          </h1>
+      <div className="relative z-10 mx-auto w-full max-w-5xl px-4 text-center sm:px-6 lg:px-8">
+        <div className="animate-fade-up flex flex-col items-center">
+          <h1 className="sr-only">Belle Vie — The safe abode for students</h1>
 
-          <p className="mt-3 font-display text-[15px] font-bold tracking-[0.04em] text-[#e9d5ff] sm:mt-4 sm:text-[18px]">
-            The safe abode for students
-          </p>
+          <img
+            src="/images/hero-title-logo.png"
+            alt="Belle Vie — The safe abode for students"
+            className="h-auto w-full max-w-[300px] object-contain drop-shadow-[0_6px_28px_rgba(13,11,16,0.85)] sm:max-w-[460px] lg:max-w-[580px]"
+          />
 
-          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:mt-9 sm:flex-row">
+          <div className="mt-12 flex w-full flex-col items-center justify-center gap-3.5 sm:mt-16 sm:w-auto sm:flex-row sm:gap-4 lg:mt-20">
             <a
               href="#visit"
               className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-[10px] bg-[#581c87] px-6 text-[14px] font-semibold text-[#ffffff] shadow-[0_8px_24px_rgba(13,11,16,0.45)] transition-colors duration-150 hover:bg-[#6b21a8] sm:w-auto"
