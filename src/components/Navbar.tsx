@@ -15,23 +15,19 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#1f1b16]/8 bg-[#faf7f2]/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-40 border-b border-[#110e16]/10 bg-[#faf8fc]/95 backdrop-blur-sm">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
         <a href="#top" className="flex min-w-0 items-center gap-2.5 sm:gap-3 group">
-          <span
-            aria-hidden="true"
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-[#1f1b16] text-[#faf7f2] transition-colors duration-150 group-hover:bg-[#b85335]"
-          >
-            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.6">
-              <path d="M4 20V9l8-5 8 5v11" strokeLinecap="round" strokeLinejoin="round" />
-              <path d="M9 20v-6h6v6" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </span>
+          <img
+            src="/images/belle-vie-logo.png"
+            alt="Belle Vie — The Safe Abode For Students"
+            className="h-11 w-11 shrink-0 object-contain transition-transform duration-150 group-hover:scale-[1.03] sm:h-12 sm:w-12"
+          />
           <div className="flex min-w-0 flex-col">
-            <span className="truncate text-[16px] font-semibold tracking-tight text-[#1f1b16] leading-tight sm:text-[17px]">
+            <span className="truncate font-display text-[17px] font-bold tracking-tight text-[#110e16] leading-tight sm:text-[19px]">
               {BELLEVIE_INFO.brandName}
             </span>
-            <span className="mt-0.5 truncate text-[11px] text-[#7b7266] leading-[1.35]">
+            <span className="mt-0.5 truncate text-[11px] font-medium text-[#581c87] leading-[1.35]">
               Boys & Girls PG · Nagasandra
             </span>
           </div>
@@ -42,7 +38,7 @@ export function Navbar() {
             <a
               key={item.href}
               href={item.href}
-              className="text-[14px] font-medium text-[#5e554a] transition-colors duration-150 hover:text-[#1f1b16]"
+              className="text-[14px] font-semibold text-[#463e52] transition-colors duration-150 hover:text-[#581c87]"
             >
               {item.label}
             </a>
@@ -52,14 +48,14 @@ export function Navbar() {
         <div className="hidden items-center gap-4 lg:flex">
           <a
             href={BELLEVIE_INFO.phoneHref}
-            className="inline-flex items-center gap-2 font-mono text-[13px] text-[#5e554a] tabular-nums transition-colors duration-150 hover:text-[#1f1b16]"
+            className="inline-flex items-center gap-2 font-mono text-[13px] font-medium text-[#463e52] tabular-nums transition-colors duration-150 hover:text-[#110e16]"
           >
-            <Phone className="h-3.5 w-3.5 text-[#7b7266]" strokeWidth={1.5} />
+            <Phone className="h-3.5 w-3.5 text-[#6b21a8]" strokeWidth={1.75} />
             {BELLEVIE_INFO.phoneDisplay}
           </a>
           <a
             href="#visit"
-            className="inline-flex h-9 items-center justify-center rounded-[8px] bg-[#1f1b16] px-4 text-[13px] font-medium text-[#faf7f2] transition-colors duration-150 hover:bg-[#b85335]"
+            className="inline-flex h-9 items-center justify-center rounded-[8px] bg-[#0d0b10] px-4 text-[13px] font-semibold text-[#ffffff] transition-colors duration-150 hover:bg-[#581c87]"
           >
             Schedule visit
           </a>
@@ -70,38 +66,38 @@ export function Navbar() {
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-[8px] border border-[#1f1b16]/12 text-[#1f1b16] transition-colors duration-150 hover:bg-[#efe9df] lg:hidden"
+          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[8px] border border-[#110e16]/15 bg-white text-[#110e16] transition-colors duration-150 hover:bg-[#f3eef8] lg:hidden"
         >
-          {mobileOpen ? <X className="h-4 w-4" strokeWidth={1.5} /> : <Menu className="h-4 w-4" strokeWidth={1.5} />}
+          {mobileOpen ? <X className="h-4 w-4" strokeWidth={1.75} /> : <Menu className="h-4 w-4" strokeWidth={1.75} />}
         </button>
       </div>
 
       {mobileOpen && (
-        <div className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-[#1f1b16]/8 bg-[#faf7f2] px-4 py-4 sm:px-6 lg:hidden">
+        <div className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-[#110e16]/10 bg-[#faf8fc] px-4 py-4 sm:px-6 lg:hidden">
           <nav className="flex flex-col gap-1">
             {NAV_LINKS.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileOpen(false)}
-                className="flex h-10 items-center rounded-[8px] px-3 text-[14px] font-medium text-[#1f1b16] transition-colors duration-150 hover:bg-[#efe9df]"
+                className="flex h-10 items-center rounded-[8px] px-3 text-[14px] font-semibold text-[#110e16] transition-colors duration-150 hover:bg-[#f3eef8] hover:text-[#581c87]"
               >
                 {item.label}
               </a>
             ))}
           </nav>
-          <div className="mt-4 flex flex-col gap-2 border-t border-[#1f1b16]/8 pt-4">
+          <div className="mt-4 flex flex-col gap-2 border-t border-[#110e16]/10 pt-4">
             <a
               href={BELLEVIE_INFO.phoneHref}
-              className="inline-flex h-10 items-center justify-center gap-2 rounded-[8px] border border-[#1f1b16]/15 bg-[#fdfbf7] px-4 font-mono text-[13px] text-[#1f1b16] tabular-nums"
+              className="inline-flex h-10 items-center justify-center gap-2 rounded-[8px] border border-[#110e16]/15 bg-white px-4 font-mono text-[13px] font-semibold text-[#110e16] tabular-nums"
             >
-              <Phone className="h-4 w-4 text-[#5e554a]" strokeWidth={1.5} />
+              <Phone className="h-4 w-4 text-[#6b21a8]" strokeWidth={1.75} />
               Call {BELLEVIE_INFO.phoneDisplay}
             </a>
             <a
               href="#visit"
               onClick={() => setMobileOpen(false)}
-              className="inline-flex h-10 items-center justify-center rounded-[8px] bg-[#1f1b16] px-4 text-[14px] font-medium text-[#faf7f2]"
+              className="inline-flex h-10 items-center justify-center rounded-[8px] bg-[#0d0b10] px-4 text-[14px] font-semibold text-[#ffffff] hover:bg-[#581c87]"
             >
               Schedule visit
             </a>

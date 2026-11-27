@@ -47,8 +47,8 @@ export const BELLEVIE_INFO = {
   whatsappHref:
     'https://wa.me/919008485999?text=Hello%20Belle%20Vie%20PG%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20near%20Christ%20Yeshwanthpur.',
   address:
-    'No 12 & 13/1, Above Vishal Mega Mart, HMT Layout, 2nd Main Road, Nagasandra, Bengaluru, Karnataka 560073',
-  shortAddress: 'No 12 & 13/1, Above Vishal Mega Mart, HMT Layout, Nagasandra',
+    'No 12 & 13/1, Beside Vishal Mega Mart, HMT Layout, 2nd Main Road, Nagasandra, Bengaluru, Karnataka 560073',
+  shortAddress: 'No 12 & 13/1, Beside Vishal Mega Mart, HMT Layout, Nagasandra',
   plusCode: '2GM3+9H Bengaluru, Karnataka',
   hours: 'Open 24 hours',
   rating: '4.5',
@@ -304,7 +304,7 @@ export const FAQS: FaqItem[] = [
     id: 'location',
     question: 'How close is the residence to Christ University Yeshwanthpur?',
     answer:
-      'We are located at No 12 & 13/1, Above Vishal Mega Mart on HMT Layout 2nd Main Road, Nagasandra — just meters from Christ University Yeshwanthpur Campus with immediate access to shops and public transit.',
+      'We are located at No 12 & 13/1, Beside Vishal Mega Mart on HMT Layout 2nd Main Road, Nagasandra — just meters from Christ University Yeshwanthpur Campus with immediate access to shops and public transit.',
   },
   {
     id: 'meals',
