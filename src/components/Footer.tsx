@@ -4,9 +4,9 @@ import { BELLEVIE_INFO } from '../data/bellevieData';
 export function Footer() {
   return (
     <footer className="bg-[#1c1917] text-[#efe9de]">
-      <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8">
-        <div className="grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-4">
+      <div className="mx-auto max-w-6xl px-4 pt-14 pb-24 sm:px-6 sm:pt-16 sm:pb-24 lg:px-8 lg:pb-20">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10">
+          <div className="sm:col-span-2 lg:col-span-4">
             <div className="flex items-center gap-3">
               <span className="flex h-9 w-9 items-center justify-center rounded-[10px] bg-[#b85335] text-[#faf7f2]">
                 <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.6">
@@ -89,7 +89,7 @@ export function Footer() {
             </ul>
           </div>
 
-          <div className="lg:col-span-3">
+          <div className="sm:col-span-2 lg:col-span-3">
             <h3 className="text-[13px] font-semibold text-[#efe9de]">Nagasandra Map</h3>
             <div className="mt-4 overflow-hidden rounded-[12px] border border-[#efe9de]/12 bg-[#26221f]">
               <iframe

@@ -15,12 +15,12 @@ export function ResidenceWings({
   const rooms = ROOM_OPTIONS[selectedWing];
 
   return (
-    <section id="residences" className="border-b border-[#1f1b16]/8 bg-[#fdfbf7] py-20 lg:py-24">
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+    <section id="residences" className="border-b border-[#1f1b16]/8 bg-[#fdfbf7] py-14 sm:py-20 lg:py-24">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
             <p className="font-mono text-[12px] text-[#b85335]">Residences & room formats</p>
-            <h2 className="mt-2 font-serif text-[34px] leading-[1.12] tracking-[-0.02em] text-[#1f1b16] sm:text-[42px]">
+            <h2 className="mt-2 font-serif text-[30px] leading-[1.12] tracking-[-0.02em] text-[#1f1b16] sm:text-[38px] lg:text-[42px]">
               Separate wings for girls and boys, furnished like a private apartment
             </h2>
             <p className="mt-3 text-[15px] leading-[1.6] text-[#5e554a]">
@@ -31,14 +31,14 @@ export function ResidenceWings({
           <div
             role="tablist"
             aria-label="Select residence wing"
-            className="inline-flex w-fit rounded-[10px] border border-[#1f1b16]/10 bg-[#f2ece1] p-1"
+            className="grid w-full shrink-0 grid-cols-2 rounded-[10px] border border-[#1f1b16]/10 bg-[#f2ece1] p-1 sm:inline-flex sm:w-fit"
           >
             <button
               type="button"
               role="tab"
               aria-selected={selectedWing === 'girls'}
               onClick={() => onSelectWing('girls')}
-              className={`h-9 rounded-[8px] px-4 text-[13px] font-medium transition-colors duration-150 ${
+              className={`h-9 whitespace-nowrap rounded-[8px] px-3 text-[13px] font-medium transition-colors duration-150 sm:px-4 ${
                 selectedWing === 'girls'
                   ? 'bg-[#1f1b16] text-[#faf7f2]'
                   : 'text-[#5e554a] hover:text-[#1f1b16]'
@@ -51,7 +51,7 @@ export function ResidenceWings({
               role="tab"
               aria-selected={selectedWing === 'boys'}
               onClick={() => onSelectWing('boys')}
-              className={`h-9 rounded-[8px] px-4 text-[13px] font-medium transition-colors duration-150 ${
+              className={`h-9 whitespace-nowrap rounded-[8px] px-3 text-[13px] font-medium transition-colors duration-150 sm:px-4 ${
                 selectedWing === 'boys'
                   ? 'bg-[#1f1b16] text-[#faf7f2]'
                   : 'text-[#5e554a] hover:text-[#1f1b16]'
@@ -62,7 +62,7 @@ export function ResidenceWings({
           </div>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
+        <div className="mt-8 grid gap-5 sm:mt-10 md:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {rooms.map((room) => (
             <article
               key={room.id}
@@ -107,7 +107,7 @@ export function ResidenceWings({
           ))}
         </div>
 
-        <div className="mt-8 rounded-[14px] border border-[#1f1b16]/10 bg-[#f2ece1] p-6">
+        <div className="mt-8 rounded-[14px] border border-[#1f1b16]/10 bg-[#f2ece1] p-5 sm:p-6">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div>
               <h3 className="text-[15px] font-semibold text-[#1f1b16]">
@@ -117,10 +117,10 @@ export function ResidenceWings({
                 Equipped for independent student routines without extra appliance purchases
               </p>
             </div>
-            <div className="grid grid-cols-2 gap-x-6 gap-y-2.5 sm:grid-cols-4">
+            <div className="grid grid-cols-1 gap-x-6 gap-y-2.5 min-[380px]:grid-cols-2 sm:grid-cols-4">
               {IN_ROOM_APPLIANCES.map((appliance) => (
                 <div key={appliance} className="flex items-center gap-2 text-[13px] text-[#1f1b16]">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#b85335]" />
+                  <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#b85335]" />
                   <span>{appliance}</span>
                 </div>
               ))}

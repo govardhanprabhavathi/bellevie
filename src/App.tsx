@@ -25,7 +25,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#faf7f2] text-[#1f1b16]">
+    <div className="min-h-screen overflow-x-clip bg-[#faf7f2] text-[#1f1b16]">
       <Navbar />
       <main>
         <Hero />
@@ -50,9 +50,9 @@ export function App() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with Belle Vie PG on WhatsApp"
-        className="fixed right-5 bottom-5 z-40 inline-flex h-12 items-center gap-2 rounded-[12px] border border-[#2e5244]/20 bg-[#2e5244] px-4 text-[13px] font-medium text-[#faf7f2] shadow-[0_8px_24px_rgba(31,27,22,0.16)] transition-colors duration-150 hover:bg-[#234135]"
+        className="fixed right-4 bottom-4 z-40 inline-flex h-11 w-11 items-center justify-center gap-2 rounded-[12px] border border-[#2e5244]/20 bg-[#2e5244] text-[13px] font-medium text-[#faf7f2] shadow-[0_8px_24px_rgba(31,27,22,0.16)] transition-colors duration-150 hover:bg-[#234135] sm:right-5 sm:bottom-5 sm:h-12 sm:w-auto sm:px-4"
       >
-        <MessageCircle className="h-4 w-4" strokeWidth={1.6} />
+        <MessageCircle className="h-4 w-4 shrink-0" strokeWidth={1.6} />
         <span className="hidden sm:inline">WhatsApp desk</span>
       </a>
     </div>

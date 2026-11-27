@@ -14,15 +14,15 @@ export function ReviewsSection() {
   });
 
   return (
-    <section id="reviews" className="border-b border-[#1f1b16]/8 bg-[#f2ece1] py-20 lg:py-24">
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+    <section id="reviews" className="border-b border-[#1f1b16]/8 bg-[#f2ece1] py-14 sm:py-20 lg:py-24">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 font-mono text-[12px] text-[#b85335]">
               <Star className="h-3.5 w-3.5 fill-[#b85335]" strokeWidth={1.5} />
               {BELLEVIE_INFO.rating} across {BELLEVIE_INFO.reviewCount} Google reviews
             </div>
-            <h2 className="mt-2 font-serif text-[34px] leading-[1.12] tracking-[-0.02em] text-[#1f1b16] sm:text-[42px]">
+            <h2 className="mt-2 font-serif text-[30px] leading-[1.12] tracking-[-0.02em] text-[#1f1b16] sm:text-[38px] lg:text-[42px]">
               Heard from parents and students living here
             </h2>
           </div>
@@ -30,7 +30,7 @@ export function ReviewsSection() {
           <div
             role="tablist"
             aria-label="Filter reviews by reviewer role"
-            className="inline-flex w-fit rounded-[10px] border border-[#1f1b16]/10 bg-[#faf7f2] p-1"
+            className="grid w-full grid-cols-3 rounded-[10px] border border-[#1f1b16]/10 bg-[#faf7f2] p-1 sm:inline-flex sm:w-fit"
           >
             {(['All', 'Parents', 'Students'] as ReviewFilter[]).map((tab) => (
               <button
@@ -39,7 +39,7 @@ export function ReviewsSection() {
                 role="tab"
                 aria-selected={filter === tab}
                 onClick={() => setFilter(tab)}
-                className={`h-8 rounded-[8px] px-3.5 text-[13px] font-medium transition-colors duration-150 ${
+                className={`h-8 rounded-[8px] px-3 text-[13px] font-medium transition-colors duration-150 sm:px-3.5 ${
                   filter === tab
                     ? 'bg-[#1f1b16] text-[#faf7f2]'
                     : 'text-[#5e554a] hover:text-[#1f1b16]'
@@ -51,7 +51,7 @@ export function ReviewsSection() {
           </div>
         </div>
 
-        <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-5 sm:mt-10 md:grid-cols-2 lg:grid-cols-3">
           {visibleReviews.map((review) => (
             <article
               key={review.id}
@@ -77,7 +77,7 @@ export function ReviewsSection() {
           ))}
         </div>
 
-        <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-[14px] border border-[#1f1b16]/10 bg-[#fdfbf7] p-6 sm:flex-row sm:items-center">
+        <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-[14px] border border-[#1f1b16]/10 bg-[#fdfbf7] p-5 sm:flex-row sm:items-center sm:p-6">
           <div className="flex items-start gap-3">
             <Shield className="mt-0.5 h-5 w-5 shrink-0 text-[#2e5244]" strokeWidth={1.5} />
             <div>
@@ -91,7 +91,7 @@ export function ReviewsSection() {
           </div>
           <a
             href={BELLEVIE_INFO.phoneHref}
-            className="shrink-0 rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-4 py-2 font-mono text-[13px] font-medium text-[#1f1b16] tabular-nums transition-colors duration-150 hover:bg-[#efe9df]"
+            className="inline-flex w-full shrink-0 items-center justify-center rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-4 py-2 font-mono text-[13px] font-medium text-[#1f1b16] tabular-nums transition-colors duration-150 hover:bg-[#efe9df] sm:w-auto"
           >
             {BELLEVIE_INFO.phoneDisplay}
           </a>

@@ -7,14 +7,14 @@ export function DiningShowcase() {
   const activeMeal = MEAL_SCHEDULE.find((slot) => slot.id === activeId) ?? MEAL_SCHEDULE[0];
 
   return (
-    <section id="dining" className="border-b border-[#efe9de]/10 bg-[#1c1917] py-20 text-[#efe9de] lg:py-24">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-12 lg:px-8">
-        <div className="lg:col-span-6">
+    <section id="dining" className="border-b border-[#efe9de]/10 bg-[#1c1917] py-14 text-[#efe9de] sm:py-20 lg:py-24">
+      <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 sm:gap-12 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <div className="min-w-0 lg:col-span-6">
           <div className="inline-flex items-center gap-2 rounded-[8px] border border-[#efe9de]/12 bg-[#26221f] px-3 py-1.5 font-mono text-[12px] text-[#e8a38d]">
             <Utensils className="h-3.5 w-3.5" strokeWidth={1.5} />
             Four meals every day
           </div>
-          <h2 className="mt-4 font-serif text-[34px] leading-[1.12] tracking-[-0.02em] text-[#efe9de] sm:text-[42px]">
+          <h2 className="mt-4 font-serif text-[30px] leading-[1.12] tracking-[-0.02em] text-[#efe9de] sm:text-[38px] lg:text-[42px]">
             Nutritious home-style dining built around student hours
           </h2>
           <p className="mt-3 text-[15px] leading-[1.6] text-[#aaa398]">
@@ -50,8 +50,8 @@ export function DiningShowcase() {
             })}
           </div>
 
-          <div className="mt-5 rounded-[12px] border border-[#efe9de]/10 bg-[#231f1c] p-6">
-            <div className="flex items-center justify-between gap-2">
+          <div className="mt-5 rounded-[12px] border border-[#efe9de]/10 bg-[#231f1c] p-5 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <h3 className="text-[17px] font-semibold text-[#efe9de]">{activeMeal.label}</h3>
               <span className="font-mono text-[12px] text-[#e8a38d]">{activeMeal.window}</span>
             </div>
@@ -69,7 +69,7 @@ export function DiningShowcase() {
           </div>
         </div>
 
-        <div className="lg:col-span-6">
+        <div className="min-w-0 lg:col-span-6">
           <div className="overflow-hidden rounded-[16px] border border-[#efe9de]/12 bg-[#26221f]">
             <img
               src="/images/dining-hall.jpg"
@@ -77,7 +77,7 @@ export function DiningShowcase() {
               className="aspect-[4/3] w-full object-cover"
               loading="lazy"
             />
-            <div className="flex items-center justify-between border-t border-[#efe9de]/10 px-5 py-3.5 text-[13px] text-[#aaa398]">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#efe9de]/10 px-4 py-3 text-[13px] text-[#aaa398] sm:px-5 sm:py-3.5">
               <span>In-house dining hall & canteen</span>
               <span className="font-mono text-[12px] text-[#efe9de]">4 daily services</span>
             </div>

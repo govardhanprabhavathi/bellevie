@@ -38,11 +38,11 @@ export function FaqAndVisitSection({
   )}`;
 
   return (
-    <section id="visit" className="bg-[#faf7f2] py-20 lg:py-24">
-      <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-12 lg:px-8">
-        <div className="lg:col-span-6">
+    <section id="visit" className="bg-[#faf7f2] py-14 sm:py-20 lg:py-24">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:gap-12 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <div className="min-w-0 lg:col-span-6">
           <p className="font-mono text-[12px] text-[#b85335]">Questions & clarity</p>
-          <h2 className="mt-2 font-serif text-[34px] leading-[1.12] tracking-[-0.02em] text-[#1f1b16] sm:text-[40px]">
+          <h2 className="mt-2 font-serif text-[30px] leading-[1.12] tracking-[-0.02em] text-[#1f1b16] sm:text-[38px] lg:text-[40px]">
             Common questions from students & parents
           </h2>
           <p className="mt-3 text-[15px] leading-[1.6] text-[#5e554a]">
@@ -82,23 +82,23 @@ export function FaqAndVisitSection({
           </div>
         </div>
 
-        <div className="lg:col-span-6">
-          <div className="rounded-[16px] border border-[#1f1b16]/12 bg-[#fdfbf7] p-6 shadow-[0_8px_24px_rgba(31,27,22,0.05)] sm:p-8">
+        <div className="min-w-0 lg:col-span-6">
+          <div className="rounded-[16px] border border-[#1f1b16]/12 bg-[#fdfbf7] p-5 shadow-[0_8px_24px_rgba(31,27,22,0.05)] sm:p-8">
             <div className="flex items-center justify-between gap-4 border-b border-[#1f1b16]/8 pb-5">
               <div>
                 <p className="font-mono text-[12px] text-[#2e5244]">Walkthrough & tariff enquiry</p>
-                <h3 className="mt-1 font-serif text-[28px] leading-tight text-[#1f1b16]">
+                <h3 className="mt-1 font-serif text-[26px] leading-tight text-[#1f1b16] sm:text-[28px]">
                   Schedule a residence visit
                 </h3>
               </div>
-              <Calendar className="h-5 w-5 text-[#b85335]" strokeWidth={1.5} />
+              <Calendar className="h-5 w-5 shrink-0 text-[#b85335]" strokeWidth={1.5} />
             </div>
 
             {submitted ? (
-              <div className="mt-6 rounded-[12px] border border-[#2e5244]/25 bg-[#2e5244]/6 p-6">
+              <div className="mt-6 rounded-[12px] border border-[#2e5244]/25 bg-[#2e5244]/6 p-4 sm:p-6">
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#2e5244]" strokeWidth={1.5} />
-                  <div>
+                  <div className="min-w-0 flex-1">
                     <h4 className="text-[16px] font-semibold text-[#1f1b16]">
                       Visit brief ready to send
                     </h4>
@@ -110,19 +110,19 @@ export function FaqAndVisitSection({
                       <div>Room: {roomType}</div>
                       {visitDate && <div>Preferred date: {visitDate}</div>}
                     </div>
-                    <div className="mt-5 flex flex-wrap gap-3">
+                    <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                       <a
                         href={whatsappQueryUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex h-10 items-center gap-2 rounded-[8px] bg-[#1f1b16] px-4 text-[13px] font-medium text-[#faf7f2] transition-colors duration-150 hover:bg-[#b85335]"
+                        className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-[8px] bg-[#1f1b16] px-4 text-[13px] font-medium text-[#faf7f2] transition-colors duration-150 hover:bg-[#b85335] sm:w-auto"
                       >
                         <MessageCircle className="h-4 w-4" strokeWidth={1.5} />
                         Send via WhatsApp
                       </a>
                       <a
                         href={BELLEVIE_INFO.phoneHref}
-                        className="inline-flex h-10 items-center gap-2 rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-4 font-mono text-[13px] text-[#1f1b16]"
+                        className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-4 font-mono text-[13px] text-[#1f1b16] sm:w-auto"
                       >
                         <Phone className="h-4 w-4" strokeWidth={1.5} />
                         {BELLEVIE_INFO.phoneDisplay}
@@ -130,7 +130,7 @@ export function FaqAndVisitSection({
                       <button
                         type="button"
                         onClick={() => setSubmitted(false)}
-                        className="text-[13px] text-[#5e554a] underline underline-offset-4 hover:text-[#1f1b16]"
+                        className="py-1 text-left text-[13px] text-[#5e554a] underline underline-offset-4 hover:text-[#1f1b16] sm:text-center"
                       >
                         Edit details
                       </button>
@@ -171,7 +171,7 @@ export function FaqAndVisitSection({
                       id="room-select"
                       value={roomType}
                       onChange={(e) => setRoomType(e.target.value)}
-                      className="mt-1.5 h-10 w-full rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-3 text-[14px] text-[#1f1b16] focus:border-[#b85335] focus:outline-none"
+                      className="mt-1.5 h-10 w-full rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-3 text-[16px] text-[#1f1b16] focus:border-[#b85335] focus:outline-none sm:text-[14px]"
                     >
                       <option value="Private Single Suite">Private Single Suite</option>
                       <option value="Twin Sharing Residence">Twin Sharing Residence</option>
@@ -188,7 +188,7 @@ export function FaqAndVisitSection({
                       type="date"
                       value={visitDate}
                       onChange={(e) => setVisitDate(e.target.value)}
-                      className="mt-1.5 h-10 w-full rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-3 text-[14px] text-[#1f1b16] focus:border-[#b85335] focus:outline-none"
+                      className="mt-1.5 h-10 w-full rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-3 text-[16px] text-[#1f1b16] focus:border-[#b85335] focus:outline-none sm:text-[14px]"
                     />
                   </div>
                 </div>
@@ -205,7 +205,7 @@ export function FaqAndVisitSection({
                       placeholder="Your full name"
                       value={visitorName}
                       onChange={(e) => setVisitorName(e.target.value)}
-                      className="mt-1.5 h-10 w-full rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-3 text-[14px] text-[#1f1b16] placeholder:text-[#7b7266] focus:border-[#b85335] focus:outline-none"
+                      className="mt-1.5 h-10 w-full rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-3 text-[16px] text-[#1f1b16] placeholder:text-[#7b7266] focus:border-[#b85335] focus:outline-none sm:text-[14px]"
                     />
                   </div>
 
@@ -220,7 +220,7 @@ export function FaqAndVisitSection({
                       placeholder="10-digit mobile number"
                       value={visitorPhone}
                       onChange={(e) => setVisitorPhone(e.target.value)}
-                      className="mt-1.5 h-10 w-full rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-3 font-mono text-[14px] text-[#1f1b16] placeholder:font-sans placeholder:text-[#7b7266] focus:border-[#b85335] focus:outline-none"
+                      className="mt-1.5 h-10 w-full rounded-[8px] border border-[#1f1b16]/15 bg-[#faf7f2] px-3 font-mono text-[16px] text-[#1f1b16] placeholder:font-sans placeholder:text-[#7b7266] focus:border-[#b85335] focus:outline-none sm:text-[14px]"
                     />
                   </div>
                 </div>

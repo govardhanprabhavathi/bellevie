@@ -7,7 +7,7 @@ import {
   Utensils,
   X,
 } from 'lucide-react';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { AMENITIES } from '../data/bellevieData';
 
 const ICON_MAP = {
@@ -47,12 +47,23 @@ export function AmenitiesAndGallery() {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const activePhoto = lightboxIndex !== null ? GALLERY_ITEMS[lightboxIndex] : null;
 
+  useEffect(() => {
+    if (lightboxIndex === null) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setLightboxIndex(null);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [lightboxIndex]);
+
   return (
-    <section id="amenities" className="border-b border-[#1f1b16]/8 bg-[#faf7f2] py-20 lg:py-24">
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+    <section id="amenities" className="border-b border-[#1f1b16]/8 bg-[#faf7f2] py-14 sm:py-20 lg:py-24">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <p className="font-mono text-[12px] text-[#b85335]">Amenities & shared spaces</p>
-          <h2 className="mt-2 font-serif text-[34px] leading-[1.12] tracking-[-0.02em] text-[#1f1b16] sm:text-[42px]">
+          <h2 className="mt-2 font-serif text-[30px] leading-[1.12] tracking-[-0.02em] text-[#1f1b16] sm:text-[38px] lg:text-[42px]">
             Built so daily errands stay inside one roof
           </h2>
           <p className="mt-3 text-[15px] leading-[1.6] text-[#5e554a]">
@@ -94,7 +105,7 @@ export function AmenitiesAndGallery() {
             <p className="text-[13px] text-[#7b7266]">Select any space to inspect in detail</p>
           </div>
 
-          <div className="mt-6 grid gap-4 md:grid-cols-3">
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {GALLERY_ITEMS.map((item, idx) => {
               return (
                 <button
@@ -106,7 +117,7 @@ export function AmenitiesAndGallery() {
                   <img
                     src={item.src}
                     alt={item.alt}
-                    className="h-64 w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02] sm:h-72"
+                    className="h-52 w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02] sm:h-64 lg:h-72"
                     loading="lazy"
                   />
                   <div className="flex items-center justify-between gap-4 border-t border-[#1f1b16]/10 bg-[#fdfbf7] px-5 py-3.5">
@@ -130,15 +141,15 @@ export function AmenitiesAndGallery() {
           role="dialog"
           aria-modal="true"
           aria-label={activePhoto.title}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#1c1917]/80 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#1c1917]/80 p-3 backdrop-blur-sm sm:p-4"
           onClick={() => setLightboxIndex(null)}
         >
           <div
-            className="w-full max-w-3xl overflow-hidden rounded-[16px] border border-[#efe9de]/15 bg-[#fdfbf7]"
+            className="max-h-[90dvh] w-full max-w-3xl overflow-y-auto rounded-[16px] border border-[#efe9de]/15 bg-[#fdfbf7]"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center justify-between border-b border-[#1f1b16]/10 px-5 py-3.5">
-              <div>
+            <div className="flex items-center justify-between gap-3 border-b border-[#1f1b16]/10 px-4 py-3 sm:px-5 sm:py-3.5">
+              <div className="min-w-0">
                 <p className="text-[15px] font-semibold text-[#1f1b16]">{activePhoto.title}</p>
                 <p className="text-[12px] text-[#5e554a]">{activePhoto.caption}</p>
               </div>
@@ -146,7 +157,7 @@ export function AmenitiesAndGallery() {
                 type="button"
                 aria-label="Close image preview"
                 onClick={() => setLightboxIndex(null)}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-[8px] border border-[#1f1b16]/12 text-[#1f1b16] hover:bg-[#efe9df]"
+                className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[8px] border border-[#1f1b16]/12 text-[#1f1b16] hover:bg-[#efe9df]"
               >
                 <X className="h-4 w-4" strokeWidth={1.5} />
               </button>
@@ -154,7 +165,7 @@ export function AmenitiesAndGallery() {
             <img
               src={activePhoto.src}
               alt={activePhoto.alt}
-              className="max-h-[75vh] w-full object-cover"
+              className="max-h-[65dvh] w-full object-cover sm:max-h-[75vh]"
             />
           </div>
         </div>

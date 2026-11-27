@@ -16,22 +16,22 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#1f1b16]/8 bg-[#faf7f2]/95 backdrop-blur-sm">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6 lg:px-8">
-        <a href="#top" className="flex items-center gap-3 group">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+        <a href="#top" className="flex min-w-0 items-center gap-2.5 sm:gap-3 group">
           <span
             aria-hidden="true"
-            className="flex h-9 w-9 items-center justify-center rounded-[10px] bg-[#1f1b16] text-[#faf7f2] transition-colors duration-150 group-hover:bg-[#b85335]"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-[#1f1b16] text-[#faf7f2] transition-colors duration-150 group-hover:bg-[#b85335]"
           >
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.6">
               <path d="M4 20V9l8-5 8 5v11" strokeLinecap="round" strokeLinejoin="round" />
               <path d="M9 20v-6h6v6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </span>
-          <div className="flex flex-col">
-            <span className="text-[17px] font-semibold tracking-tight text-[#1f1b16] leading-none">
+          <div className="flex min-w-0 flex-col">
+            <span className="truncate text-[16px] font-semibold tracking-tight text-[#1f1b16] leading-tight sm:text-[17px]">
               {BELLEVIE_INFO.brandName}
             </span>
-            <span className="mt-1 text-[11px] text-[#7b7266] leading-none">
+            <span className="mt-0.5 truncate text-[11px] text-[#7b7266] leading-[1.35]">
               Boys & Girls PG · Nagasandra
             </span>
           </div>
@@ -77,7 +77,7 @@ export function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-[#1f1b16]/8 bg-[#faf7f2] px-6 py-4 lg:hidden">
+        <div className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-[#1f1b16]/8 bg-[#faf7f2] px-4 py-4 sm:px-6 lg:hidden">
           <nav className="flex flex-col gap-1">
             {NAV_LINKS.map((item) => (
               <a
