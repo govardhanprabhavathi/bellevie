@@ -49,16 +49,16 @@ export function ResidenceWings({
           <div className="max-w-2xl">
             <p className="font-mono text-[12px] font-semibold text-[#6b21a8]">Residences & room formats</p>
             <h2 className="mt-2 font-display text-[30px] font-bold leading-[1.12] tracking-[-0.02em] text-[#110e16] sm:text-[38px] lg:text-[42px]">
-              Separate wings for girls and boys, furnished like a private apartment
+              Separate towers for girls and boys, furnished like a private apartment
             </h2>
             <p className="mt-3 text-[15px] leading-[1.6] text-[#463e52]">
-              Choose your residential wing to inspect available room configurations. Every option includes daily housekeeping, laundry, four meals, and in-room kitchenette essentials.
+              Choose your residential tower to inspect available room configurations. Every option includes daily housekeeping, laundry, four meals, and in-room kitchenette essentials.
             </p>
           </div>
 
           <div
             role="tablist"
-            aria-label="Select residence wing"
+            aria-label="Select residence tower"
             className="grid w-full shrink-0 grid-cols-2 rounded-[10px] border border-[#110e16]/12 bg-[#f3eef8] p-1 sm:inline-flex sm:w-fit"
           >
             <button
@@ -72,7 +72,7 @@ export function ResidenceWings({
                   : 'text-[#463e52] hover:text-[#110e16]'
               }`}
             >
-              Girls PG wing
+              Girls PG tower
             </button>
             <button
               type="button"
@@ -85,7 +85,7 @@ export function ResidenceWings({
                   : 'text-[#463e52] hover:text-[#110e16]'
               }`}
             >
-              Boys PG wing
+              Boys PG tower
             </button>
           </div>
         </div>
@@ -99,13 +99,13 @@ export function ResidenceWings({
               <div className="md:col-span-7">
                 <div className="inline-flex items-center gap-2 rounded-[8px] border border-[#a855f7]/35 bg-[#2b1442] px-3 py-1 font-mono text-[12px] font-semibold text-[#e9d5ff]">
                   <Play className="h-3.5 w-3.5 fill-[#c084fc] text-[#c084fc]" strokeWidth={1.75} />
-                  Girls PG Wing · Walkthrough
+                  Girls PG Tower · Walkthrough
                 </div>
                 <h3 className="mt-4 font-display text-[24px] font-bold leading-[1.15] text-[#ffffff] sm:text-[30px]">
-                  Inside the Girls PG Wing
+                  Inside the Girls PG Tower
                 </h3>
                 <p className="mt-2.5 max-w-xl text-[14px] leading-[1.6] text-[#c5bdd0] sm:text-[15px]">
-                  Take a look inside our dedicated Girls Wing — spacious sunlit rooms, secured corridors, in-room appliances, and everyday student comfort right beside Vishal Mega Mart.
+                  Take a look inside our dedicated Girls Tower — spacious sunlit & ventilated large windows, secured corridors, in-room appliances, and everyday student comfort right beside Christ University.
                 </p>
                 <div className="mt-5">
                   <button
@@ -113,7 +113,7 @@ export function ResidenceWings({
                     onClick={() => onSelectRoomForTour('girls', 'Twin Sharing Residence')}
                     className="inline-flex h-10 items-center justify-center gap-2 rounded-[8px] bg-[#581c87] px-4 text-[13px] font-semibold text-[#ffffff] transition-colors duration-150 hover:bg-[#6b21a8]"
                   >
-                    Book a Girls Wing tour
+                    Book a Girls Tower tour
                     <ArrowUpRight className="h-4 w-4" strokeWidth={1.75} />
                   </button>
                 </div>

@@ -33,7 +33,7 @@ export function FaqAndVisitSection({
 
   const whatsappQueryUrl = `https://wa.me/919008485999?text=${encodeURIComponent(
     `Hello Belle Vie PG, I am ${visitorName || 'enquiring'} (${visitorPhone || 'contact pending'}) regarding ${
-      wing === 'girls' ? 'Girls PG Wing' : 'Boys PG Wing'
+      wing === 'girls' ? 'Girls PG Tower' : 'Boys PG Tower'
     } — ${roomType}${visitDate ? ` for a visit on ${visitDate}` : ''}.`
   )}`;
 
@@ -106,7 +106,7 @@ export function FaqAndVisitSection({
                       Thank you, {visitorName}. Send this walkthrough request directly on WhatsApp or call our 24-hour desk to confirm your arrival slot.
                     </p>
                     <div className="mt-4 rounded-[8px] border border-[#110e16]/10 bg-white p-3.5 font-mono text-[12px] text-[#110e16]">
-                      <div>Wing: {wing === 'girls' ? 'Girls PG' : 'Boys PG'}</div>
+                      <div>Tower: {wing === 'girls' ? 'Girls PG' : 'Boys PG'}</div>
                       <div>Room: {roomType}</div>
                       {visitDate && <div>Preferred date: {visitDate}</div>}
                     </div>
@@ -142,7 +142,7 @@ export function FaqAndVisitSection({
               <form onSubmit={handleSubmit} className="mt-6 space-y-4">
                 <div>
                   <label className="block text-[13px] font-semibold text-[#110e16]">
-                    Residence wing
+                    Residence tower
                   </label>
                   <div className="mt-2 grid grid-cols-2 gap-2">
                     {(['girls', 'boys'] as const).map((option) => (
@@ -156,7 +156,7 @@ export function FaqAndVisitSection({
                             : 'border-[#110e16]/12 bg-white text-[#463e52] hover:text-[#110e16]'
                         }`}
                       >
-                        {option === 'girls' ? 'Girls PG wing' : 'Boys PG wing'}
+                        {option === 'girls' ? 'Girls PG tower' : 'Boys PG tower'}
                       </button>
                     ))}
                   </div>

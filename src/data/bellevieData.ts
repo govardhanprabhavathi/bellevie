@@ -129,7 +129,7 @@ export const ROOM_OPTIONS: Record<'girls' | 'boys', RoomOption[]> = {
         '4 daily meals & laundry included',
       ],
       image: '/images/bedroom.jpeg',
-      imageAlt: 'Air-conditioned room setup in the Boys wing at Belle Vie PG',
+      imageAlt: 'Air-conditioned room setup in the Boys tower at Belle Vie PG',
     },
     {
       id: 'boys-twin',
@@ -143,7 +143,7 @@ export const ROOM_OPTIONS: Record<'girls' | 'boys', RoomOption[]> = {
         'Daily housekeeping & laundry service',
       ],
       image: '/images/bedroom.jpeg',
-      imageAlt: 'Twin-sharing room in the Boys wing',
+      imageAlt: 'Twin-sharing room in the Boys tower',
     },
     {
       id: 'boys-triple',
@@ -157,7 +157,7 @@ export const ROOM_OPTIONS: Record<'girls' | 'boys', RoomOption[]> = {
         '24/7 security & common lounge access',
       ],
       image: '/images/bedroom.jpeg',
-      imageAlt: 'Triple-sharing room in the Boys wing',
+      imageAlt: 'Triple-sharing room in the Boys tower',
     },
   ],
 };
@@ -298,7 +298,7 @@ export const FAQS: FaqItem[] = [
     id: 'wings',
     question: 'Does Belle Vie offer accommodation for both boys and girls?',
     answer:
-      'Yes. Belle Vie Boys & Girls PG provides separate, dedicated accommodation wings for girls and boys, maintaining strict entry protocols and 24-hour reception.',
+      'Yes. Belle Vie Boys & Girls PG provides separate, dedicated accommodation towers for girls and boys, maintaining strict entry protocols and 24-hour reception.',
   },
   {
     id: 'location',
