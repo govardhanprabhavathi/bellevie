@@ -1,4 +1,5 @@
-import { ArrowUpRight, Check } from 'lucide-react';
+import { ArrowUpRight, Check, Play } from 'lucide-react';
+import { useEffect, useRef } from 'react';
 import { IN_ROOM_APPLIANCES, ROOM_OPTIONS } from '../data/bellevieData';
 
 interface ResidenceWingsProps {
@@ -13,6 +14,33 @@ export function ResidenceWings({
   onSelectRoomForTour,
 }: ResidenceWingsProps) {
   const rooms = ROOM_OPTIONS[selectedWing];
+  const videoWrapperRef = useRef<HTMLDivElement | null>(null);
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+
+  useEffect(() => {
+    if (selectedWing !== 'girls') return;
+    const wrapper = videoWrapperRef.current;
+    const video = videoRef.current;
+    if (!wrapper || !video) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            video.play().catch(() => {
+              // Browser policy may defer autoplay until interaction.
+            });
+          } else {
+            video.pause();
+          }
+        }
+      },
+      { threshold: 0.25 }
+    );
+
+    observer.observe(wrapper);
+    return () => observer.disconnect();
+  }, [selectedWing]);
 
   return (
     <section id="residences" className="border-b border-[#110e16]/10 bg-[#ffffff] py-14 sm:py-20 lg:py-24">
@@ -61,6 +89,53 @@ export function ResidenceWings({
             </button>
           </div>
         </div>
+
+        {selectedWing === 'girls' && (
+          <div
+            ref={videoWrapperRef}
+            className="mt-8 overflow-hidden rounded-[16px] border border-[#110e16]/12 bg-[#0d0b10] text-[#ffffff]"
+          >
+            <div className="grid items-center gap-6 p-5 sm:p-8 md:grid-cols-12">
+              <div className="md:col-span-7">
+                <div className="inline-flex items-center gap-2 rounded-[8px] border border-[#a855f7]/35 bg-[#2b1442] px-3 py-1 font-mono text-[12px] font-semibold text-[#e9d5ff]">
+                  <Play className="h-3.5 w-3.5 fill-[#c084fc] text-[#c084fc]" strokeWidth={1.75} />
+                  Girls PG Wing · Walkthrough
+                </div>
+                <h3 className="mt-4 font-display text-[24px] font-bold leading-[1.15] text-[#ffffff] sm:text-[30px]">
+                  Inside the Girls PG Wing
+                </h3>
+                <p className="mt-2.5 max-w-xl text-[14px] leading-[1.6] text-[#c5bdd0] sm:text-[15px]">
+                  Take a look inside our dedicated Girls Wing — spacious sunlit rooms, secured corridors, in-room appliances, and everyday student comfort right beside Vishal Mega Mart.
+                </p>
+                <div className="mt-5">
+                  <button
+                    type="button"
+                    onClick={() => onSelectRoomForTour('girls', 'Twin Sharing Residence')}
+                    className="inline-flex h-10 items-center justify-center gap-2 rounded-[8px] bg-[#581c87] px-4 text-[13px] font-semibold text-[#ffffff] transition-colors duration-150 hover:bg-[#6b21a8]"
+                  >
+                    Book a Girls Wing tour
+                    <ArrowUpRight className="h-4 w-4" strokeWidth={1.75} />
+                  </button>
+                </div>
+              </div>
+
+              <div className="md:col-span-5">
+                <div className="mx-auto max-w-[260px] overflow-hidden rounded-[14px] border border-white/15 bg-[#16121c] sm:max-w-[280px]">
+                  <video
+                    ref={videoRef}
+                    src="/videos/ladies-wing.mp4"
+                    muted
+                    loop
+                    playsInline
+                    controls
+                    preload="metadata"
+                    className="block aspect-[9/16] w-full bg-[#0d0b10] object-cover"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
 
         <div className="mt-8 grid gap-5 sm:mt-10 md:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {rooms.map((room) => (
