@@ -2,7 +2,7 @@ import { Coffee, HeartPulse, MapPin, ShoppingBag } from 'lucide-react';
 
 const CAFETERIA_LOGOS = [
   { id: 'f1', name: 'KFC', src: '/images/f1.png', pad: true },
-  { id: 'f2', name: 'Frozen Bottle', src: '/images/f2.png', pad: true },
+  { id: 'f2', name: 'Subway', src: '/images/f2.png', pad: false },
   { id: 'f4', name: 'Polar Bear', src: '/images/f4.png', pad: false },
   { id: 'f3', name: 'Agrahara Cafe', src: '/images/f3.png', pad: false },
 ] as const;
@@ -15,7 +15,7 @@ const NEIGHBORHOOD_GROUPS = [
     icon: Coffee,
     spanMobile: 'col-span-2 md:col-span-1',
     listLayout: 'grid grid-cols-2 gap-2',
-    places: ['KFC', 'Frozen Bottle', 'Polar Bear', 'Agrahara Cafe'],
+    places: ['KFC', 'Subway', 'Polar Bear', 'Agrahara Cafe'],
   },
   {
     id: 'supermarkets',

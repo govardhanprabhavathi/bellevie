@@ -16,17 +16,21 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#110e16]/10 bg-[#faf8fc]/95 backdrop-blur-sm">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:h-[72px] sm:px-6 lg:px-8">
-        <a
-          href="#top"
-          aria-label="Belle Vie — The Safe Abode For Students"
-          className="flex shrink-0 items-center group"
-        >
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+        <a href="#top" className="flex min-w-0 items-center gap-2.5 sm:gap-3 group">
           <img
-            src="/images/blacktextlogo.png"
+            src="/images/belle-vie-logo.png"
             alt="Belle Vie — The Safe Abode For Students"
-            className="h-12 w-auto object-contain transition-transform duration-150 group-hover:scale-[1.02] sm:h-14"
+            className="h-11 w-11 shrink-0 object-contain transition-transform duration-150 group-hover:scale-[1.03] sm:h-12 sm:w-12"
           />
+          <div className="flex min-w-0 flex-col">
+            <span className="truncate font-display text-[17px] font-bold tracking-tight text-[#110e16] leading-tight sm:text-[19px]">
+              {BELLEVIE_INFO.brandName}
+            </span>
+            <span className="mt-0.5 truncate text-[11px] font-medium text-[#581c87] leading-[1.35]">
+              Boys & Girls PG · Nagasandra
+            </span>
+          </div>
         </a>
 
         <nav aria-label="Primary navigation" className="hidden items-center gap-7 lg:flex">
