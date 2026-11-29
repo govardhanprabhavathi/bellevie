@@ -84,7 +84,7 @@ export const ROOM_OPTIONS: Record<'girls' | 'boys', RoomOption[]> = {
         'Fridge, microwave, kettle & TV',
         '4 daily meals & laundry included',
       ],
-      image: '/images/hero-room.jpg',
+      image: '/images/bedroom.jpeg',
       imageAlt: 'Air-conditioned bedroom setup with study desk, fridge, microwave, and kettle at Belle Vie PG',
     },
     {
@@ -98,7 +98,7 @@ export const ROOM_OPTIONS: Record<'girls' | 'boys', RoomOption[]> = {
         'Fridge, microwave, kettle & TV',
         'Daily room cleaning & high-speed Wi-Fi',
       ],
-      image: '/images/hero-room.jpg',
+      image: '/images/bedroom.jpeg',
       imageAlt: 'Sunlit twin-sharing bedroom at Belle Vie PG',
     },
     {
@@ -112,7 +112,7 @@ export const ROOM_OPTIONS: Record<'girls' | 'boys', RoomOption[]> = {
         'In-room appliances & climate control',
         'Access to gym, game zone & 4 meals',
       ],
-      image: '/images/hero-room.jpg',
+      image: '/images/bedroom.jpeg',
       imageAlt: 'Spacious multi-sharing room setup at Belle Vie PG',
     },
   ],
@@ -128,7 +128,7 @@ export const ROOM_OPTIONS: Record<'girls' | 'boys', RoomOption[]> = {
         'Fridge, microwave, kettle & TV',
         '4 daily meals & laundry included',
       ],
-      image: '/images/hero-room.jpg',
+      image: '/images/bedroom.jpeg',
       imageAlt: 'Air-conditioned room setup in the Boys wing at Belle Vie PG',
     },
     {
@@ -142,7 +142,7 @@ export const ROOM_OPTIONS: Record<'girls' | 'boys', RoomOption[]> = {
         'Fridge, microwave, kettle & TV',
         'Daily housekeeping & laundry service',
       ],
-      image: '/images/hero-room.jpg',
+      image: '/images/bedroom.jpeg',
       imageAlt: 'Twin-sharing room in the Boys wing',
     },
     {
@@ -156,7 +156,7 @@ export const ROOM_OPTIONS: Record<'girls' | 'boys', RoomOption[]> = {
         'In-room microwave, kettle & fridge',
         '24/7 security & common lounge access',
       ],
-      image: '/images/hero-room.jpg',
+      image: '/images/bedroom.jpeg',
       imageAlt: 'Triple-sharing room in the Boys wing',
     },
   ],

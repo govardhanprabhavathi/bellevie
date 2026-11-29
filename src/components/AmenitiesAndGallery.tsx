@@ -22,24 +22,24 @@ const ICON_MAP = {
 const GALLERY_ITEMS = [
   {
     id: 'room',
-    title: 'Furnished twin room',
-    caption: 'Oak study desks, TV, fridge, microwave & electric kettle',
-    src: '/images/hero-room.jpg',
-    alt: 'Furnished twin bedroom with study desks and kitchenette',
+    title: 'Furnished student rooms',
+    caption: 'Study desks, wardrobes, and clean spacious layouts',
+    src: '/images/bedroom.jpeg',
+    alt: 'Real furnished student bedroom at Belle Vie PG with desks and storage cabinets',
   },
   {
     id: 'dining',
-    title: 'Common dining hall',
+    title: 'Rooftop dining hall',
     caption: 'Four freshly prepared home-style meals every day',
-    src: '/images/dining-hall.jpg',
-    alt: 'Bright student dining hall with oak tables and self-serve counter',
+    src: '/images/dinning.jpeg',
+    alt: 'Open-air covered rooftop dining hall at Belle Vie PG with wooden benches and tables',
   },
   {
     id: 'gym',
-    title: 'Fitness gym & gaming lounge',
-    caption: 'In-house workout zone and indoor games room',
-    src: '/images/gym-lounge.jpg',
-    alt: 'Residential gym equipment and indoor gaming lounge',
+    title: 'In-house fitness gym',
+    caption: 'Treadmills, cardio bikes, weights, and full-wall mirrors',
+    src: '/images/gym.jpeg',
+    alt: 'In-house fitness gym at Belle Vie PG with treadmills and strength equipment',
   },
 ];
 
@@ -165,7 +165,7 @@ export function AmenitiesAndGallery() {
             <img
               src={activePhoto.src}
               alt={activePhoto.alt}
-              className="max-h-[65dvh] w-full object-cover sm:max-h-[75vh]"
+              className="max-h-[65dvh] w-full bg-[#0d0b10] object-contain sm:max-h-[75vh]"
             />
           </div>
         </div>
