@@ -39,7 +39,8 @@ export interface FaqItem {
 
 export const BELLEVIE_INFO = {
   brandName: 'Belle Vie',
-  fullName: 'Belle Vie Boys & Girls PG',
+  fullName: 'Belle Vie PG',
+  operatorName: 'D&G Associates',
   operatorSite: 'http://dgresidences.in/',
   operatorLabel: 'dgresidences.in',
   phoneDisplay: '090084 85999',
@@ -47,13 +48,12 @@ export const BELLEVIE_INFO = {
   whatsappHref:
     'https://wa.me/919008485999?text=Hello%20Belle%20Vie%20PG%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20near%20Christ%20Yeshwanthpur.',
   address:
-    'No 12 & 13/1, Beside Christ University, HMT Layout, 2nd Main Road, Nagasandra, Bengaluru, Karnataka 560073',
-  shortAddress: 'No 12 & 13/1, Beside Christ University, HMT Layout',
+    'Belle Vie Arcade, Besides Christ University, HMT Layout, Nagasandra Post, Bangalore 560073',
+  shortAddress: 'Belle Vie Arcade, Besides Christ University, HMT Layout',
   plusCode: '2GM3+9H Bengaluru, Karnataka',
   hours: 'Open 24 hours',
   rating: '4.5',
   reviewCount: '177',
-  inclusivity: 'LGBTQ+ friendly',
   mapEmbedUrl:
     'https://www.google.com/maps?q=Belle+Vie+Boys+%26+Girls+PG+Nagasandra+Bengaluru+560073&output=embed',
   mapDirectionsUrl:
@@ -298,7 +298,7 @@ export const FAQS: FaqItem[] = [
     id: 'wings',
     question: 'Does Belle Vie offer accommodation for both boys and girls?',
     answer:
-      'Yes. Belle Vie Boys & Girls PG provides separate, dedicated accommodation towers for girls and boys, maintaining strict entry protocols and 24-hour reception.',
+      'Yes. Belle Vie PG provides separate, dedicated accommodation towers for girls and boys, maintaining strict entry protocols and 24-hour reception.',
   },
   {
     id: 'location',
@@ -322,7 +322,7 @@ export const FAQS: FaqItem[] = [
     id: 'safety',
     question: 'What safety and housekeeping measures are in place?',
     answer:
-      'The building operates 24 hours with CCTV surveillance across common areas, controlled entry, daily room cleaning, and laundry services.',
+      'The building operates 24 hours with Face Recognition access control, Lady Security Guards, Lady Wardens, and CCTV surveillance across common areas, alongside daily room cleaning and laundry services.',
   },
   {
     id: 'terms',

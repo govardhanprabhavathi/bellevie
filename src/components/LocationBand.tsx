@@ -19,7 +19,7 @@ export function LocationBand() {
               100 meters from Christ University Yeshwanthpur Campus
             </h2>
             <p className="mt-3 text-[15px] leading-[1.6] text-[#463e52]">
-              Situated directly beside Christ University, HMT Layout on 2nd Main Road — just 100 meters from Christ University Yeshwanthpur Campus — residents enjoy immediate access to groceries, public transit across Nagasandra, and a quick walk to lectures without peak-hour Bangalore traffic.
+              Located at {BELLEVIE_INFO.address} — just 100 meters from Christ University Yeshwanthpur Campus — residents enjoy immediate access to groceries, public transit across Nagasandra, and a quick walk to lectures without peak-hour Bangalore traffic.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a
@@ -53,7 +53,7 @@ export function LocationBand() {
               <MapPin className="h-4 w-4 shrink-0 text-[#c084fc]" strokeWidth={1.75} />
               <span className="font-mono text-[12px] font-semibold text-[#ffffff]">{BELLEVIE_INFO.plusCode}</span>
               <span className="hidden text-white/25 sm:inline">·</span>
-              <span>Beside Christ University, HMT Layout, 2nd Main Road</span>
+              <span>{BELLEVIE_INFO.shortAddress}</span>
             </div>
           </div>
         </div>

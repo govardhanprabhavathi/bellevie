@@ -28,7 +28,7 @@ export function Navbar() {
               {BELLEVIE_INFO.brandName}
             </span>
             <span className="mt-0.5 truncate text-[11px] font-medium text-[#581c87] leading-[1.35]">
-              Boys & Girls PG · Nagasandra
+              Nagasandra · Bangalore
             </span>
           </div>
         </a>

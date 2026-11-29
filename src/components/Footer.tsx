@@ -15,7 +15,7 @@ export function Footer() {
               />
               <div>
                 <p className="font-display text-[18px] font-bold text-[#ffffff]">{BELLEVIE_INFO.fullName}</p>
-                <p className="text-[12px] font-medium text-[#c084fc]">{BELLEVIE_INFO.inclusivity}</p>
+                <p className="text-[12px] font-medium text-[#c084fc]">{BELLEVIE_INFO.operatorName}</p>
               </div>
             </div>
             <p className="mt-4 max-w-sm text-[14px] leading-[1.6] text-[#c5bdd0]">
@@ -92,7 +92,7 @@ export function Footer() {
             <h3 className="font-display text-[14px] font-bold text-[#ffffff]">Nagasandra Map</h3>
             <div className="mt-4 overflow-hidden rounded-[12px] border border-white/15 bg-[#16121c]">
               <iframe
-                title="Belle Vie Boys & Girls PG Location"
+                title="Belle Vie PG Location"
                 src={BELLEVIE_INFO.mapEmbedUrl}
                 className="h-44 w-full border-0"
                 loading="lazy"
@@ -103,7 +103,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-[12px] text-[#978ca6] sm:flex-row sm:items-center">
-          <p>{BELLEVIE_INFO.fullName} · HMT Layout, Nagasandra, Bengaluru 560073</p>
+          <p>{BELLEVIE_INFO.fullName} · {BELLEVIE_INFO.address}</p>
           <p className="font-mono text-[#c5bdd0]">Plus Code: {BELLEVIE_INFO.plusCode}</p>
         </div>
       </div>
