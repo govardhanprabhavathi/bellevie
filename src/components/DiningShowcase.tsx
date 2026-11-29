@@ -1,6 +1,10 @@
-import { Check, Utensils } from 'lucide-react';
+import { Check, ExternalLink, Utensils } from 'lucide-react';
 import { useState } from 'react';
 import { MEAL_SCHEDULE } from '../data/bellevieData';
+
+const INSTAGRAM_REEL_URL =
+  'https://www.instagram.com/reel/C58VfMWMvR2/?avpt=MTA5cnVkbDY2Z3kxaw==';
+const INSTAGRAM_REEL_EMBED_URL = 'https://www.instagram.com/reel/C58VfMWMvR2/embed/';
 
 export function DiningShowcase() {
   const [activeId, setActiveId] = useState(MEAL_SCHEDULE[0].id);
@@ -74,17 +78,26 @@ export function DiningShowcase() {
         </div>
 
         <div className="min-w-0 lg:col-span-6">
-          <div className="overflow-hidden rounded-[16px] border border-white/12 bg-[#16121c]">
-            <img
-              src="/images/dining-hall.jpg"
-              alt="Clean sunlit common dining hall at Belle Vie PG with oak tables and home-style meal service"
-              className="aspect-[4/3] w-full object-cover"
-              loading="lazy"
-            />
-            <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 px-4 py-3 text-[13px] text-[#c5bdd0] sm:px-5 sm:py-3.5">
-              <span>In-house dining hall & canteen</span>
-              <span className="font-mono text-[12px] font-semibold text-[#d8b4fe]">4 daily services</span>
+          <div className="mx-auto max-w-[360px] overflow-hidden rounded-[16px] border border-white/12 bg-[#16121c]">
+            <div className="aspect-[9/14] w-full bg-[#0d0b10]">
+              <iframe
+                title="Belle Vie Instagram Reel"
+                src={INSTAGRAM_REEL_EMBED_URL}
+                className="h-full w-full border-0"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                allowFullScreen
+                loading="lazy"
+              />
             </div>
+            <a
+              href={INSTAGRAM_REEL_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-between gap-2 border-t border-white/10 bg-[#16121c] px-4 py-3.5 text-[13px] font-semibold text-[#ffffff] transition-colors duration-150 hover:bg-[#581c87]"
+            >
+              <span>Watch on Instagram (@belle_vie_abode)</span>
+              <ExternalLink className="h-4 w-4 shrink-0 text-[#d8b4fe]" strokeWidth={1.75} />
+            </a>
           </div>
         </div>
       </div>
