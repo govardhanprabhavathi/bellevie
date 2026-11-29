@@ -1,17 +1,46 @@
 import { Check, ExternalLink, Utensils } from 'lucide-react';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { MEAL_SCHEDULE } from '../data/bellevieData';
 
 const INSTAGRAM_REEL_URL =
   'https://www.instagram.com/reel/C58VfMWMvR2/?avpt=MTA5cnVkbDY2Z3kxaw==';
-const INSTAGRAM_REEL_EMBED_URL = 'https://www.instagram.com/reel/C58VfMWMvR2/embed/';
 
 export function DiningShowcase() {
   const [activeId, setActiveId] = useState(MEAL_SCHEDULE[0].id);
   const activeMeal = MEAL_SCHEDULE.find((slot) => slot.id === activeId) ?? MEAL_SCHEDULE[0];
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    const video = videoRef.current;
+    if (!section || !video) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            video.play().catch(() => {
+              // Ignore autoplay block if browser policy defers playback.
+            });
+          } else {
+            video.pause();
+          }
+        }
+      },
+      { threshold: 0.25 }
+    );
+
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, []);
 
   return (
-    <section id="dining" className="border-b border-white/10 bg-[#0d0b10] py-14 text-[#f8f6fb] sm:py-20 lg:py-24">
+    <section
+      ref={sectionRef}
+      id="dining"
+      className="border-b border-white/10 bg-[#0d0b10] py-14 text-[#f8f6fb] sm:py-20 lg:py-24"
+    >
       <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 sm:gap-12 sm:px-6 lg:grid-cols-12 lg:px-8">
         <div className="min-w-0 lg:col-span-6">
           <div className="inline-flex items-center gap-2 rounded-[8px] border border-[#a855f7]/30 bg-[#2b1442] px-3 py-1.5 font-mono text-[12px] font-semibold text-[#d8b4fe]">
@@ -78,27 +107,27 @@ export function DiningShowcase() {
         </div>
 
         <div className="min-w-0 lg:col-span-6">
-          <div className="mx-auto max-w-[360px] overflow-hidden rounded-[16px] border border-white/12 bg-[#16121c]">
-            <div className="aspect-[9/14] w-full bg-[#0d0b10]">
-              <iframe
-                title="Belle Vie Instagram Reel"
-                src={INSTAGRAM_REEL_EMBED_URL}
-                className="h-full w-full border-0"
-                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-                allowFullScreen
-                loading="lazy"
-              />
-            </div>
-            <a
-              href={INSTAGRAM_REEL_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-between gap-2 border-t border-white/10 bg-[#16121c] px-4 py-3.5 text-[13px] font-semibold text-[#ffffff] transition-colors duration-150 hover:bg-[#581c87]"
-            >
+          <a
+            href={INSTAGRAM_REEL_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Watch Belle Vie cafeteria video on Instagram"
+            className="group block overflow-hidden rounded-[16px] border border-white/12 bg-[#16121c] transition-colors duration-150 hover:border-[#a855f7]/60"
+          >
+            <video
+              ref={videoRef}
+              src="/videos/cafeteria.mp4"
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              className="block aspect-video w-full bg-[#0d0b10] object-cover"
+            />
+            <div className="flex items-center justify-between gap-2 border-t border-white/10 bg-[#16121c] px-4 py-3 text-[13px] font-semibold text-[#ffffff] transition-colors duration-150 group-hover:bg-[#581c87] sm:px-5 sm:py-3.5">
               <span>Watch on Instagram (@belle_vie_abode)</span>
               <ExternalLink className="h-4 w-4 shrink-0 text-[#d8b4fe]" strokeWidth={1.75} />
-            </a>
-          </div>
+            </div>
+          </a>
         </div>
       </div>
     </section>
