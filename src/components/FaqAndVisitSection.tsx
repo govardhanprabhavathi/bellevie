@@ -46,7 +46,7 @@ export function FaqAndVisitSection({
             Common questions from students & parents
           </h2>
           <p className="mt-3 text-[15px] leading-[1.6] text-[#463e52]">
-            Everything to know before visiting No 12 & 13/1 beside Vishal Mega Mart in HMT Layout.
+            Everything to know before visiting No 12 & 13/1 beside Christ University, HMT Layout.
           </p>
 
           <div className="mt-8 space-y-3">

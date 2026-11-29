@@ -4,7 +4,7 @@ import { BELLEVIE_INFO } from '../data/bellevieData';
 const HIGHLIGHTS = [
   { label: 'Google Maps rating', value: '4.5 / 5', meta: '177 verified reviews' },
   { label: 'Daily meal service', value: '4 meals', meta: 'Breakfast to dinner' },
-  { label: 'Distance from campus', value: '250 meters', meta: 'Christ Yeshwanthpur' },
+  { label: 'Distance from campus', value: '100 meters', meta: 'Christ Yeshwanthpur' },
   { label: 'Front desk & entry', value: '24 hours', meta: 'Monitored all week' },
 ];
 
@@ -16,10 +16,10 @@ export function LocationBand() {
           <div className="lg:col-span-6">
             <p className="font-mono text-[12px] font-semibold text-[#6b21a8]">HMT Layout · Nagasandra</p>
             <h2 className="mt-2 font-display text-[30px] font-bold leading-[1.12] tracking-[-0.02em] text-[#110e16] sm:text-[38px]">
-              250 meters from Christ University Yeshwanthpur Campus
+              100 meters from Christ University Yeshwanthpur Campus
             </h2>
             <p className="mt-3 text-[15px] leading-[1.6] text-[#463e52]">
-              Situated directly beside Vishal Mega Mart on 2nd Main Road — just 250 meters from Christ University Yeshwanthpur Campus — residents enjoy immediate access to groceries, public transit across Nagasandra, and a quick walk to lectures without peak-hour Bangalore traffic.
+              Situated directly beside Christ University, HMT Layout on 2nd Main Road — just 100 meters from Christ University Yeshwanthpur Campus — residents enjoy immediate access to groceries, public transit across Nagasandra, and a quick walk to lectures without peak-hour Bangalore traffic.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a
@@ -53,7 +53,7 @@ export function LocationBand() {
               <MapPin className="h-4 w-4 shrink-0 text-[#c084fc]" strokeWidth={1.75} />
               <span className="font-mono text-[12px] font-semibold text-[#ffffff]">{BELLEVIE_INFO.plusCode}</span>
               <span className="hidden text-white/25 sm:inline">·</span>
-              <span>Beside Vishal Mega Mart, 2nd Main Road</span>
+              <span>Beside Christ University, HMT Layout, 2nd Main Road</span>
             </div>
           </div>
         </div>

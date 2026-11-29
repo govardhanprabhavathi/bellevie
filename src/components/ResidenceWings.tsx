@@ -105,7 +105,7 @@ export function ResidenceWings({
                   Inside the Girls PG Tower
                 </h3>
                 <p className="mt-2.5 max-w-xl text-[14px] leading-[1.6] text-[#c5bdd0] sm:text-[15px]">
-                  Take a look inside our dedicated Girls Tower — spacious sunlit & ventilated large windows, secured corridors, in-room appliances, and everyday student comfort right beside Christ University.
+                  Take a look inside our dedicated Girls Tower — spacious sunlit & ventilated large windows, secured corridors, in-room appliances, and everyday student comfort right beside Christ University, HMT Layout.
                 </p>
                 <div className="mt-5">
                   <button
@@ -186,7 +186,7 @@ export function ResidenceWings({
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div>
               <h3 className="font-display text-[16px] font-bold text-[#110e16]">
-                Included across furnished rooms
+                With 30 plus amenities
               </h3>
               <p className="mt-1 text-[13px] text-[#463e52]">
                 Equipped for independent student routines without extra appliance purchases

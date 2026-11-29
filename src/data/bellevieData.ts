@@ -47,8 +47,8 @@ export const BELLEVIE_INFO = {
   whatsappHref:
     'https://wa.me/919008485999?text=Hello%20Belle%20Vie%20PG%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20near%20Christ%20Yeshwanthpur.',
   address:
-    'No 12 & 13/1, Beside Vishal Mega Mart, HMT Layout, 2nd Main Road, Nagasandra, Bengaluru, Karnataka 560073',
-  shortAddress: 'No 12 & 13/1, Beside Vishal Mega Mart, HMT Layout, Nagasandra',
+    'No 12 & 13/1, Beside Christ University, HMT Layout, 2nd Main Road, Nagasandra, Bengaluru, Karnataka 560073',
+  shortAddress: 'No 12 & 13/1, Beside Christ University, HMT Layout',
   plusCode: '2GM3+9H Bengaluru, Karnataka',
   hours: 'Open 24 hours',
   rating: '4.5',
@@ -216,21 +216,21 @@ export const AMENITIES: AmenityItem[] = [
     id: 'security',
     title: '24/7 Security & CCTV Coverage',
     description:
-      'Round-the-clock entry monitoring, CCTV across common corridors, and 24-hour staff availability for resident safety.',
+      'With Lady Security Guards and face recognition access controlled entrance.',
     category: 'Safety',
   },
   {
     id: 'gym',
-    title: 'In-House Fitness Gym',
+    title: 'In-House Fitness Gym & Yoga Area',
     description:
-      'Dedicated workout equipment inside the residence so students can train without commuting to an outside gym.',
+      'Dedicated workout equipment and yoga area inside the residence so students can train without commuting to an outside gym.',
     category: 'Wellness',
   },
   {
     id: 'gaming',
-    title: 'Indoor Gaming Zone',
+    title: 'Indoor Gaming Zone & Library',
     description:
-      'Common recreation and indoor games area built to help residents unwind with peers after classes.',
+      'Common recreation, indoor games area, and quiet study library built to help residents unwind and focus after classes.',
     category: 'Wellness',
   },
   {
@@ -304,7 +304,7 @@ export const FAQS: FaqItem[] = [
     id: 'location',
     question: 'How close is the residence to Christ University Yeshwanthpur?',
     answer:
-      'We are located at No 12 & 13/1, Beside Vishal Mega Mart on HMT Layout 2nd Main Road, Nagasandra — just 250 meters from Christ University Yeshwanthpur Campus with immediate access to shops and public transit.',
+      'We are located at No 12 & 13/1, Beside Christ University, HMT Layout on 2nd Main Road, Nagasandra — just 100 meters from Christ University Yeshwanthpur Campus with immediate access to shops and public transit.',
   },
   {
     id: 'meals',

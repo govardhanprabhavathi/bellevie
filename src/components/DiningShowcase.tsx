@@ -51,7 +51,7 @@ export function DiningShowcase() {
             Nutritious home-style dining built around student hours
           </h2>
           <p className="mt-3 text-[15px] leading-[1.6] text-[#c5bdd0]">
-            Residents consistently highlight the dining hall for serving four balanced meals daily — including an afternoon snack service between lectures and evening study.
+            Residents consistently highlight the dining hall for serving four balanced meals daily — including an Evening Snack service between lectures and evening study.
           </p>
 
           <div
