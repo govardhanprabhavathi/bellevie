@@ -1,10 +1,10 @@
-import { ExternalLink, MapPin, Navigation } from 'lucide-react';
+import { MapPin, Navigation } from 'lucide-react';
 import { BELLEVIE_INFO } from '../data/bellevieData';
 
 const HIGHLIGHTS = [
   { label: 'Google Maps rating', value: '4.5 / 5', meta: '177 verified reviews' },
   { label: 'Daily meal service', value: '4 meals', meta: 'Breakfast to dinner' },
-  { label: 'Campus proximity', value: 'Walking', meta: 'Near Christ Yeshwanthpur' },
+  { label: 'Distance from campus', value: '250 meters', meta: 'Christ Yeshwanthpur' },
   { label: 'Front desk & entry', value: '24 hours', meta: 'Monitored all week' },
 ];
 
@@ -16,10 +16,10 @@ export function LocationBand() {
           <div className="lg:col-span-6">
             <p className="font-mono text-[12px] font-semibold text-[#6b21a8]">HMT Layout · Nagasandra</p>
             <h2 className="mt-2 font-display text-[30px] font-bold leading-[1.12] tracking-[-0.02em] text-[#110e16] sm:text-[38px]">
-              Steps from Christ University Yeshwanthpur Campus
+              250 meters from Christ University Yeshwanthpur Campus
             </h2>
             <p className="mt-3 text-[15px] leading-[1.6] text-[#463e52]">
-              Situated directly beside Vishal Mega Mart on 2nd Main Road, residents enjoy immediate access to groceries, public transit across Nagasandra, and a quick walk to lectures without peak-hour Bangalore traffic.
+              Situated directly beside Vishal Mega Mart on 2nd Main Road — just 250 meters from Christ University Yeshwanthpur Campus — residents enjoy immediate access to groceries, public transit across Nagasandra, and a quick walk to lectures without peak-hour Bangalore traffic.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a
@@ -30,15 +30,6 @@ export function LocationBand() {
               >
                 <Navigation className="h-4 w-4" strokeWidth={1.75} />
                 Open in Google Maps
-              </a>
-              <a
-                href={BELLEVIE_INFO.operatorSite}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-[8px] border border-[#110e16]/15 bg-white px-4 text-[13px] font-semibold text-[#110e16] transition-colors duration-150 hover:bg-[#0d0b10] hover:text-white sm:w-auto"
-              >
-                {BELLEVIE_INFO.operatorLabel}
-                <ExternalLink className="h-3.5 w-3.5" strokeWidth={1.75} />
               </a>
             </div>
           </div>

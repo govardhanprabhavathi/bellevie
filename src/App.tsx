@@ -7,6 +7,7 @@ import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
 import { LocationBand } from './components/LocationBand';
 import { Navbar } from './components/Navbar';
+import { NearestChillSpots } from './components/NearestChillSpots';
 import { ResidenceWings } from './components/ResidenceWings';
 import { ReviewsSection } from './components/ReviewsSection';
 import { BELLEVIE_INFO } from './data/bellevieData';
@@ -35,6 +36,7 @@ export function App() {
           onSelectRoomForTour={handleSelectRoomForTour}
         />
         <LocationBand />
+        <NearestChillSpots />
         <DiningShowcase />
         <AmenitiesAndGallery />
         <ReviewsSection />

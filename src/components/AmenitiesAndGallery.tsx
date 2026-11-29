@@ -113,15 +113,15 @@ export function AmenitiesAndGallery() {
                 key={item.id}
                 type="button"
                 onClick={() => setLightboxIndex(idx)}
-                className="group relative overflow-hidden rounded-[14px] border border-[#110e16]/12 bg-[#0d0b10] text-left"
+                className="group relative flex h-full flex-col overflow-hidden rounded-[14px] border border-[#110e16]/12 bg-white text-left"
               >
                 <img
                   src={item.src}
                   alt={item.alt}
-                  className="h-52 w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02] sm:h-64 lg:h-72"
+                  className="block h-52 w-full shrink-0 object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02] sm:h-64 lg:h-72"
                   loading="lazy"
                 />
-                <div className="flex items-center justify-between gap-4 border-t border-white/10 bg-white px-5 py-3.5">
+                <div className="flex flex-1 items-center justify-between gap-4 border-t border-[#110e16]/10 bg-white px-5 py-3.5">
                   <div>
                     <p className="font-display text-[15px] font-bold text-[#110e16]">{item.title}</p>
                     <p className="mt-0.5 text-[12px] text-[#463e52]">{item.caption}</p>

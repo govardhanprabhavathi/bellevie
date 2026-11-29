@@ -304,7 +304,7 @@ export const FAQS: FaqItem[] = [
     id: 'location',
     question: 'How close is the residence to Christ University Yeshwanthpur?',
     answer:
-      'We are located at No 12 & 13/1, Beside Vishal Mega Mart on HMT Layout 2nd Main Road, Nagasandra — just meters from Christ University Yeshwanthpur Campus with immediate access to shops and public transit.',
+      'We are located at No 12 & 13/1, Beside Vishal Mega Mart on HMT Layout 2nd Main Road, Nagasandra — just 250 meters from Christ University Yeshwanthpur Campus with immediate access to shops and public transit.',
   },
   {
     id: 'meals',
