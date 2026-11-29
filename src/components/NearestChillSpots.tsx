@@ -1,69 +1,91 @@
-import { Coffee, HeartPulse, ShoppingBag } from 'lucide-react';
+import { Coffee, HeartPulse, MapPin, ShoppingBag } from 'lucide-react';
 
 const NEIGHBORHOOD_GROUPS = [
   {
     id: 'cafeterias',
     title: 'Cafeterias & Hangouts',
-    subtitle: 'Popular spots nearby for coffee, desserts & quick bites',
+    distance: 'Within 100m',
     icon: Coffee,
+    spanMobile: 'col-span-2 md:col-span-1',
+    listLayout: 'grid grid-cols-2 gap-2',
     places: ['KFC', 'Frozen Bottle', 'Polar Bear', 'Agrahara Cafe'],
   },
   {
     id: 'supermarkets',
-    title: 'Nearest Supermarkets',
-    subtitle: 'Everyday groceries, essentials & household shopping',
+    title: 'Supermarkets',
+    distance: 'Near PG · 100m',
     icon: ShoppingBag,
+    spanMobile: 'col-span-1',
+    listLayout: 'grid grid-cols-1 gap-2',
     places: ['Vishal Mart', 'Olive Mart'],
   },
   {
     id: 'pharmacies',
-    title: 'Pharmacies & Care',
-    subtitle: 'Trusted medical stores steps from the residence',
+    title: 'Pharmacies',
+    distance: 'Within 100m',
     icon: HeartPulse,
+    spanMobile: 'col-span-1',
+    listLayout: 'grid grid-cols-1 gap-2',
     places: ['Apollo Pharmacy', 'MediPlus'],
   },
 ] as const;
 
 export function NearestChillSpots() {
   return (
-    <section id="chill-spots" className="border-b border-[#110e16]/10 bg-[#ffffff] py-14 sm:py-20 lg:py-24">
+    <section
+      id="chill-spots"
+      className="border-b border-white/10 bg-[#0d0b10] py-10 text-[#f8f6fb] sm:py-16 lg:py-20"
+    >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
-          <p className="font-mono text-[12px] font-semibold text-[#6b21a8]">Around HMT Layout</p>
-          <h2 className="mt-2 font-display text-[30px] font-bold leading-[1.12] tracking-[-0.02em] text-[#110e16] sm:text-[38px] lg:text-[42px]">
-            Nearest Chill Spots
-          </h2>
-          <p className="mt-3 text-[15px] leading-[1.6] text-[#463e52]">
-            Cafeterias, supermarkets, and pharmacies right around Belle Vie so snacks, groceries, and essentials stay effortless between classes.
-          </p>
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div className="max-w-2xl">
+            <p className="font-mono text-[12px] font-semibold text-[#c084fc]">
+              Around HMT Layout · Within 100m
+            </p>
+            <h2 className="mt-1.5 font-display text-[28px] font-bold leading-[1.12] tracking-[-0.02em] text-[#ffffff] sm:text-[36px] lg:text-[42px]">
+              Nearest Chill Spots
+            </h2>
+            <p className="mt-2 text-[14px] leading-[1.55] text-[#c5bdd0] sm:text-[15px]">
+              All located within 100 meters of Belle Vie PG — quick walks for coffee, late-night snacks, groceries, and pharmacy essentials.
+            </p>
+          </div>
+
+          <div className="inline-flex w-fit shrink-0 items-center gap-2 rounded-[8px] border border-[#a855f7]/35 bg-[#2b1442] px-3 py-1.5 font-mono text-[12px] font-semibold text-[#e9d5ff]">
+            <MapPin className="h-3.5 w-3.5 text-[#c084fc]" strokeWidth={1.75} />
+            <span>100m / right near the PG</span>
+          </div>
         </div>
 
-        <div className="mt-8 grid gap-5 sm:mt-10 md:grid-cols-3">
+        <div className="mt-6 grid grid-cols-2 gap-3 sm:mt-8 sm:gap-4 md:grid-cols-3 md:gap-5">
           {NEIGHBORHOOD_GROUPS.map((group) => {
             const Icon = group.icon;
             return (
               <div
                 key={group.id}
-                className="flex flex-col rounded-[14px] border border-[#110e16]/12 bg-[#faf8fc] p-6"
+                className={`flex flex-col rounded-[14px] border border-white/12 bg-[#16121c] p-3.5 sm:p-5 ${group.spanMobile}`}
               >
-                <div className="flex items-center gap-3">
-                  <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] bg-[#0d0b10] text-[#c084fc]">
-                    <Icon className="h-[18px] w-[18px]" strokeWidth={1.75} />
-                  </span>
-                  <div>
-                    <h3 className="font-display text-[17px] font-bold text-[#110e16]">{group.title}</h3>
-                    <p className="text-[12px] text-[#6a6078]">{group.subtitle}</p>
+                <div className="flex items-start justify-between gap-2">
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[8px] bg-[#581c87] text-[#ffffff] sm:h-9 sm:w-9">
+                      <Icon className="h-4 w-4" strokeWidth={1.75} />
+                    </span>
+                    <div className="min-w-0">
+                      <h3 className="truncate font-display text-[14px] font-bold text-[#ffffff] sm:text-[16px]">
+                        {group.title}
+                      </h3>
+                      <p className="font-mono text-[11px] text-[#c084fc]">{group.distance}</p>
+                    </div>
                   </div>
                 </div>
 
-                <ul className="mt-5 space-y-2.5 border-t border-[#110e16]/10 pt-4">
+                <ul className={`mt-3.5 border-t border-white/10 pt-3 ${group.listLayout}`}>
                   {group.places.map((place) => (
                     <li
                       key={place}
-                      className="flex items-center justify-between rounded-[8px] border border-[#110e16]/8 bg-white px-3.5 py-2.5 text-[14px] font-semibold text-[#110e16]"
+                      className="flex items-center justify-between gap-1.5 rounded-[8px] border border-white/10 bg-[#201a29] px-2.5 py-2 text-[12px] font-semibold text-[#ffffff] sm:px-3 sm:text-[13px]"
                     >
-                      <span>{place}</span>
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#6b21a8]" />
+                      <span className="truncate">{place}</span>
+                      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#c084fc]" />
                     </li>
                   ))}
                 </ul>
