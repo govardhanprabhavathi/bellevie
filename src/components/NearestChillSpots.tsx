@@ -1,5 +1,12 @@
 import { Coffee, HeartPulse, MapPin, ShoppingBag } from 'lucide-react';
 
+const CAFETERIA_LOGOS = [
+  { id: 'f1', name: 'KFC', src: '/images/f1.png', pad: true },
+  { id: 'f2', name: 'Frozen Bottle', src: '/images/f2.png', pad: true },
+  { id: 'f4', name: 'Polar Bear', src: '/images/f4.png', pad: false },
+  { id: 'f3', name: 'Agrahara Cafe', src: '/images/f3.png', pad: false },
+] as const;
+
 const NEIGHBORHOOD_GROUPS = [
   {
     id: 'cafeterias',
@@ -89,6 +96,27 @@ export function NearestChillSpots() {
                     </li>
                   ))}
                 </ul>
+
+                {group.id === 'cafeterias' && (
+                  <div className="mt-3 grid grid-cols-4 gap-2 border-t border-white/10 pt-3">
+                    {CAFETERIA_LOGOS.map((logo) => (
+                      <div
+                        key={logo.id}
+                        title={logo.name}
+                        className={`flex aspect-square items-center justify-center overflow-hidden rounded-[10px] bg-white ${
+                          logo.pad ? 'p-1.5' : ''
+                        }`}
+                      >
+                        <img
+                          src={logo.src}
+                          alt={`${logo.name} logo`}
+                          className="h-full w-full object-contain"
+                          loading="lazy"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
             );
           })}
